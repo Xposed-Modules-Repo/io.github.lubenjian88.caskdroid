@@ -33,6 +33,8 @@
 
 按应用数量估算，实际覆盖约 60–75%。
 
+> **不保证所有软件都有效果。** 列表实现方式千差万别，同一个应用的不同页面也可能一部分生效一部分不生效。装完先在自己常用的应用里试，能生效再勾「所有应用」。
+
 ## 已知限制
 
 - **MIUI 设置的分组卡片背景不跟随动画**：卡片白底由 `miuix.recyclerview.card.CardItemDecoration` 按分组绘制，item 自身背景是全透明，装饰器只读布局位置，对 View 的 alpha / translationY / scale 完全不感知。这是分组卡片与逐行动画的粒度冲突，不是实现缺陷。
@@ -48,6 +50,14 @@ Xiaomi 13（fuxi）/ Android 17 / KernelSU + LSPosed 2.2.1（API 102）。
 - QQ 群：https://qm.qq.com/q/nOTV0LYVfG
 - 酷安：https://www.coolapk.com/u/25714013
 - 抖音：https://v.douyin.com/7IfRQAa4kos/
+
+## 支持
+
+如果这个模块帮到你，可以请我喝个水：
+
+<p align="center">
+  <img src="reward_qr.png" width="260" alt="赞赏码">
+</p>
 
 ---
 
